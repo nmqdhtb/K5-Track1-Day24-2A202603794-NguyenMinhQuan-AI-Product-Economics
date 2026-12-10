@@ -110,11 +110,11 @@ Giờ tính từ lúc bắt đầu buổi; theo tài liệu CS9 là 09:00–13:0
 
 ## 1. Thông tin người nộp
 
-- Họ và tên: <!-- Điền -->
-- Mã học viên: <!-- Điền -->
-- Lớp: <!-- Điền -->
-- Sản phẩm AI: <!-- Điền: một câu, sản phẩm làm gì, cho ai, "1 việc" là gì -->
-- Nguồn số liệu: <!-- Điền: "Dự án của nhóm" hoặc "Đề bài 1 · SổSạch" / "Đề bài 2 · ChấmNhanh" / "Đề bài 3 · ShopViết" -->
+- Họ và tên: Nguyễn Minh Quân
+- Mã học viên: 2A202603794
+- Lớp: L3 - Track 1
+- Sản phẩm AI: Trợ lý AI sàng lọc CV và tạo câu hỏi phỏng vấn sơ bộ theo khung năng lực riêng cho phòng nhân sự SME (1 việc = ẩn danh PII, chấm điểm 1 hồ sơ CV và gợi ý câu hỏi phỏng vấn sơ bộ).
+- Nguồn số liệu: Dự án của nhóm (kế thừa sản phẩm và số liệu nền từ repo Ngày 23: https://github.com/nmqdhtb/K5-Track1-Day23-2A202603794-NguyenMinhQuan-AI-Product-Roadmap)
 
 | Phần | Ở đâu |
 |---|---|
